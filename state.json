@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T23:50:35.965Z",
+  "updated": "2026-11-29T23:55:25.798Z",
   "guild": {
     "name": "YuChaYuan",
     "prefix": "YCY",
@@ -3735,12 +3735,12 @@
       "username": "StopRain",
       "rank": "recruit",
       "online": true,
-      "server": "EU18",
+      "server": "AS3",
       "tna": 29,
       "baselineTna": 26,
       "baselineTs": "2026-09-18T07:45:37.390Z",
       "gained": 3,
-      "lastSeen": "2026-11-29T23:50:35.965Z",
+      "lastSeen": "2026-11-29T23:55:25.798Z",
       "lastRaid": "2026-11-12T08:00:51.452Z",
       "byDay": {
         "2026-09-30": 26,
