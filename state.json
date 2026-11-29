@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T15:35:25.845Z",
+  "updated": "2026-11-29T15:40:33.998Z",
   "guild": {
     "name": "YuChaYuan",
     "prefix": "YCY",
@@ -94,7 +94,7 @@
       "baselineTna": 1502,
       "baselineTs": "2026-06-06T18:47:42.183Z",
       "gained": 117,
-      "lastSeen": "2026-11-29T15:35:25.845Z",
+      "lastSeen": "2026-11-29T15:40:33.998Z",
       "lastRaid": "2026-10-31T16:30:58.798Z",
       "byDay": {
         "2026-09-30": 1536,
@@ -1052,7 +1052,7 @@
       "baselineTna": 4,
       "baselineTs": "2026-07-24T13:40:33.852Z",
       "gained": 112,
-      "lastSeen": "2026-11-29T15:35:25.845Z",
+      "lastSeen": "2026-11-29T15:40:33.998Z",
       "lastRaid": "2026-11-18T16:30:44.818Z",
       "byDay": {
         "2026-09-30": 33,
@@ -1943,19 +1943,6 @@
         "2026-11-29": 5
       }
     },
-    "dee2dace-d0b6-4347-a063-58d3c6b164aa": {
-      "username": "Ace_TheKing",
-      "rank": "captain",
-      "online": false,
-      "server": null,
-      "tna": null,
-      "baselineTna": null,
-      "baselineTs": null,
-      "gained": 0,
-      "lastSeen": "2026-08-18T13:40:34.405Z",
-      "lastRaid": null,
-      "byDay": {}
-    },
     "ff4ab2eb-5610-4160-a64a-eee42bd7fa47": {
       "username": "TNTLoveMe",
       "rank": "captain",
@@ -2030,6 +2017,19 @@
         "2026-11-28": 942,
         "2026-11-29": 942
       }
+    },
+    "dee2dace-d0b6-4347-a063-58d3c6b164aa": {
+      "username": "Ace_TheKing",
+      "rank": "captain",
+      "online": false,
+      "server": null,
+      "tna": null,
+      "baselineTna": null,
+      "baselineTs": null,
+      "gained": 0,
+      "lastSeen": "2026-08-18T13:40:34.405Z",
+      "lastRaid": null,
+      "byDay": {}
     },
     "5ae0cb76-5816-43b7-aadd-89fc3c3ff1f8": {
       "username": "HKers",
@@ -2612,12 +2612,12 @@
       "username": "YoyoBreaker",
       "rank": "recruiter",
       "online": true,
-      "server": "AS4",
+      "server": "NA5",
       "tna": 59,
       "baselineTna": 53,
       "baselineTs": "2026-06-06T18:47:42.183Z",
       "gained": 6,
-      "lastSeen": "2026-11-29T15:35:25.845Z",
+      "lastSeen": "2026-11-29T15:40:33.998Z",
       "lastRaid": "2026-10-23T19:10:38.040Z",
       "byDay": {
         "2026-09-30": 58,
@@ -3318,7 +3318,7 @@
       "baselineTna": 3,
       "baselineTs": "2026-11-15T11:00:51.471Z",
       "gained": 21,
-      "lastSeen": "2026-11-29T15:35:25.845Z",
+      "lastSeen": "2026-11-29T15:40:33.998Z",
       "lastRaid": "2026-11-26T06:55:30.082Z",
       "byDay": {
         "2026-11-15": 3,
@@ -3836,12 +3836,12 @@
       "username": "ANTONY_71",
       "rank": "recruit",
       "online": true,
-      "server": "AS4",
+      "server": "NA5",
       "tna": 28,
       "baselineTna": 23,
       "baselineTs": "2026-06-06T18:47:42.183Z",
       "gained": 5,
-      "lastSeen": "2026-11-29T15:35:25.845Z",
+      "lastSeen": "2026-11-29T15:40:33.998Z",
       "lastRaid": "2026-11-06T15:25:26.501Z",
       "byDay": {
         "2026-09-30": 24,
