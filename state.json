@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T16:25:27.169Z",
+  "updated": "2026-11-30T16:30:45.201Z",
   "guild": {
     "name": "YuChaYuan",
     "prefix": "YCY",
@@ -7,7 +7,7 @@
     "raidShort": "TNA",
     "color": "#2ca089"
   },
-  "online": 4,
+  "online": 5,
   "memberCount": 90,
   "members": {
     "0aef2f69-7099-4658-ba4a-c8227e3ee974": {
@@ -94,7 +94,7 @@
       "baselineTna": 1502,
       "baselineTs": "2026-06-06T18:47:42.183Z",
       "gained": 117,
-      "lastSeen": "2026-11-30T16:25:27.169Z",
+      "lastSeen": "2026-11-30T16:30:45.201Z",
       "lastRaid": "2026-10-31T16:30:58.798Z",
       "byDay": {
         "2026-10-01": 1536,
@@ -1048,12 +1048,12 @@
       "username": "woody123_is_god",
       "rank": "captain",
       "online": true,
-      "server": "AS9",
+      "server": "AS11",
       "tna": 116,
       "baselineTna": 4,
       "baselineTs": "2026-07-24T13:40:33.852Z",
       "gained": 112,
-      "lastSeen": "2026-11-30T16:25:27.169Z",
+      "lastSeen": "2026-11-30T16:30:45.201Z",
       "lastRaid": "2026-11-18T16:30:44.818Z",
       "byDay": {
         "2026-10-01": 34,
@@ -4048,13 +4048,13 @@
     "dc3b2aad-2940-4bb6-87f9-09cf6aed8ef9": {
       "username": "ShinyYeecat",
       "rank": "recruit",
-      "online": false,
-      "server": null,
+      "online": true,
+      "server": "AS1",
       "tna": null,
       "baselineTna": null,
       "baselineTs": null,
       "gained": 0,
-      "lastSeen": "2026-10-25T05:05:29.402Z",
+      "lastSeen": "2026-11-30T16:30:45.201Z",
       "lastRaid": null,
       "byDay": {}
     },
@@ -4155,7 +4155,7 @@
       "baselineTna": 84,
       "baselineTs": "2026-10-30T13:45:37.782Z",
       "gained": 9,
-      "lastSeen": "2026-11-30T16:25:27.169Z",
+      "lastSeen": "2026-11-30T16:30:45.201Z",
       "lastRaid": "2026-11-17T19:30:47.903Z",
       "byDay": {
         "2026-10-30": 87,
@@ -4799,7 +4799,7 @@
       "baselineTna": 1,
       "baselineTs": "2026-11-03T15:55:30.803Z",
       "gained": 0,
-      "lastSeen": "2026-11-30T16:25:27.169Z",
+      "lastSeen": "2026-11-30T16:30:45.201Z",
       "lastRaid": null,
       "byDay": {
         "2026-11-03": 1,
