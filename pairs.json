@@ -346,10 +346,10 @@
     "4791eb57-3607-4647-8d4f-59aaa879c5a4|d3062613-f674-46dd-b5d7-9e75c39d8f31": {
       "a": "4791eb57-3607-4647-8d4f-59aaa879c5a4",
       "b": "d3062613-f674-46dd-b5d7-9e75c39d8f31",
-      "samples": 121,
+      "samples": 122,
       "usernameA": "0110jimmy",
       "usernameB": "Coffee96357412",
-      "lastTs": "2026-12-01T15:55:29.041Z"
+      "lastTs": "2026-12-01T16:00:58.397Z"
     },
     "497f4a05-e2e7-4e0b-97f5-bc1fdf4c7522|d3062613-f674-46dd-b5d7-9e75c39d8f31": {
       "a": "497f4a05-e2e7-4e0b-97f5-bc1fdf4c7522",
@@ -2122,10 +2122,10 @@
     "35a6a719-027c-4c77-b7be-1ecc7458b8bd|e4a23668-57d7-4f17-b58f-4a0fd17870ec": {
       "a": "35a6a719-027c-4c77-b7be-1ecc7458b8bd",
       "b": "e4a23668-57d7-4f17-b58f-4a0fd17870ec",
-      "samples": 426,
+      "samples": 427,
       "usernameA": "Tomzd90",
       "usernameB": "woody123_is_god",
-      "lastTs": "2026-11-30T12:55:29.501Z"
+      "lastTs": "2026-12-01T16:00:58.397Z"
     },
     "35a6a719-027c-4c77-b7be-1ecc7458b8bd|4791eb57-3607-4647-8d4f-59aaa879c5a4": {
       "a": "35a6a719-027c-4c77-b7be-1ecc7458b8bd",
@@ -3114,10 +3114,10 @@
     "4791eb57-3607-4647-8d4f-59aaa879c5a4|72d00858-9575-4561-8393-d668ce1c42c8": {
       "a": "4791eb57-3607-4647-8d4f-59aaa879c5a4",
       "b": "72d00858-9575-4561-8393-d668ce1c42c8",
-      "samples": 152,
+      "samples": 153,
       "usernameA": "0110jimmy",
       "usernameB": "zhoushen1025",
-      "lastTs": "2026-12-01T15:55:29.041Z"
+      "lastTs": "2026-12-01T16:00:58.397Z"
     },
     "3c41a732-3c0e-426e-b770-8c7b49056be9|72d00858-9575-4561-8393-d668ce1c42c8": {
       "a": "3c41a732-3c0e-426e-b770-8c7b49056be9",
@@ -4242,10 +4242,10 @@
     "9ae6255e-35dd-4c80-9808-3985ddcb8fcc|b0458dac-f293-4f08-9757-4044a41f86b8": {
       "a": "9ae6255e-35dd-4c80-9808-3985ddcb8fcc",
       "b": "b0458dac-f293-4f08-9757-4044a41f86b8",
-      "samples": 42,
+      "samples": 43,
       "usernameA": "Ivan1119",
       "usernameB": "CC_KayOWO",
-      "lastTs": "2026-12-01T15:55:29.041Z"
+      "lastTs": "2026-12-01T16:00:58.397Z"
     },
     "415b7101-6d90-4d17-ab5c-a92856b645ac|e2b6e8e4-0265-44c6-8892-a63733adc7fa": {
       "a": "415b7101-6d90-4d17-ab5c-a92856b645ac",
@@ -4746,11 +4746,19 @@
     "72d00858-9575-4561-8393-d668ce1c42c8|d3062613-f674-46dd-b5d7-9e75c39d8f31": {
       "a": "72d00858-9575-4561-8393-d668ce1c42c8",
       "b": "d3062613-f674-46dd-b5d7-9e75c39d8f31",
-      "samples": 1,
+      "samples": 2,
       "usernameA": "zhoushen1025",
       "usernameB": "Coffee96357412",
-      "lastTs": "2026-12-01T15:55:29.041Z"
+      "lastTs": "2026-12-01T16:00:58.397Z"
+    },
+    "365cbbc3-e56a-42f1-8f7c-4eb9914512bf|b9c2e93b-7902-4b2a-af5b-e743f514a073": {
+      "a": "365cbbc3-e56a-42f1-8f7c-4eb9914512bf",
+      "b": "b9c2e93b-7902-4b2a-af5b-e743f514a073",
+      "samples": 1,
+      "usernameA": "UUUUUZii_",
+      "usernameB": "Robbie04",
+      "lastTs": "2026-12-01T16:00:58.397Z"
     }
   },
-  "updated": "2026-12-01T15:55:29.041Z"
+  "updated": "2026-12-01T16:00:58.397Z"
 }
