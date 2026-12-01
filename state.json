@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T13:00:54.782Z",
+  "updated": "2026-12-01T13:05:27.398Z",
   "guild": {
     "name": "YuChaYuan",
     "prefix": "YCY",
@@ -94,7 +94,7 @@
       "baselineTna": 1502,
       "baselineTs": "2026-06-06T18:47:42.183Z",
       "gained": 117,
-      "lastSeen": "2026-12-01T13:00:54.782Z",
+      "lastSeen": "2026-12-01T13:05:27.398Z",
       "lastRaid": "2026-10-31T16:30:58.798Z",
       "byDay": {
         "2026-10-02": 1536,
@@ -1054,7 +1054,7 @@
       "baselineTna": 4,
       "baselineTs": "2026-07-24T13:40:33.852Z",
       "gained": 112,
-      "lastSeen": "2026-12-01T13:00:54.782Z",
+      "lastSeen": "2026-12-01T13:05:27.398Z",
       "lastRaid": "2026-11-18T16:30:44.818Z",
       "byDay": {
         "2026-10-02": 34,
@@ -2430,7 +2430,7 @@
       "baselineTna": 4,
       "baselineTs": "2026-11-18T07:20:30.285Z",
       "gained": 11,
-      "lastSeen": "2026-12-01T13:00:54.782Z",
+      "lastSeen": "2026-12-01T13:05:27.398Z",
       "lastRaid": "2026-11-25T14:30:46.831Z",
       "byDay": {
         "2026-11-18": 5,
@@ -3915,19 +3915,6 @@
         "2026-12-01": 28
       }
     },
-    "2ca488e3-821f-4db4-b2c2-1dbbd7dcba84": {
-      "username": "jamesk217",
-      "rank": "recruit",
-      "online": false,
-      "server": null,
-      "tna": null,
-      "baselineTna": null,
-      "baselineTs": null,
-      "gained": 0,
-      "lastSeen": "2026-10-08T17:50:33.986Z",
-      "lastRaid": null,
-      "byDay": {}
-    },
     "b0458dac-f293-4f08-9757-4044a41f86b8": {
       "username": "CC_KayOWO",
       "rank": "recruit",
@@ -3937,7 +3924,7 @@
       "baselineTna": 10,
       "baselineTs": "2026-11-04T04:15:37.820Z",
       "gained": 0,
-      "lastSeen": "2026-12-01T13:00:54.782Z",
+      "lastSeen": "2026-12-01T13:05:27.398Z",
       "lastRaid": null,
       "byDay": {
         "2026-11-04": 10,
@@ -3969,6 +3956,19 @@
         "2026-11-30": 10,
         "2026-12-01": 10
       }
+    },
+    "2ca488e3-821f-4db4-b2c2-1dbbd7dcba84": {
+      "username": "jamesk217",
+      "rank": "recruit",
+      "online": false,
+      "server": null,
+      "tna": null,
+      "baselineTna": null,
+      "baselineTs": null,
+      "gained": 0,
+      "lastSeen": "2026-10-08T17:50:33.986Z",
+      "lastRaid": null,
+      "byDay": {}
     },
     "6672330c-008f-49bf-9f85-97a0f055297a": {
       "username": "SparkyRui",
@@ -4161,7 +4161,7 @@
       "baselineTna": 84,
       "baselineTs": "2026-10-30T13:45:37.782Z",
       "gained": 9,
-      "lastSeen": "2026-12-01T13:00:54.782Z",
+      "lastSeen": "2026-12-01T13:05:27.398Z",
       "lastRaid": "2026-11-17T19:30:47.903Z",
       "byDay": {
         "2026-10-30": 87,
@@ -4807,7 +4807,7 @@
       "baselineTna": 1,
       "baselineTs": "2026-11-03T15:55:30.803Z",
       "gained": 0,
-      "lastSeen": "2026-12-01T13:00:54.782Z",
+      "lastSeen": "2026-12-01T13:05:27.398Z",
       "lastRaid": null,
       "byDay": {
         "2026-11-03": 1,
