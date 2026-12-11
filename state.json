@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T10:35:28.957Z",
+  "updated": "2026-12-11T10:40:35.985Z",
   "guild": {
     "name": "YuChaYuan",
     "prefix": "YCY",
@@ -7,7 +7,7 @@
     "raidShort": "TNA",
     "color": "#2ca089"
   },
-  "online": 3,
+  "online": 2,
   "memberCount": 88,
   "members": {
     "0aef2f69-7099-4658-ba4a-c8227e3ee974": {
@@ -89,12 +89,12 @@
       "username": "0110jimmy",
       "rank": "chief",
       "online": true,
-      "server": "AS9",
+      "server": "AS13",
       "tna": 1624,
       "baselineTna": 1502,
       "baselineTs": "2026-06-06T18:47:42.183Z",
       "gained": 122,
-      "lastSeen": "2026-12-11T10:35:28.957Z",
+      "lastSeen": "2026-12-11T10:40:35.985Z",
       "lastRaid": "2026-12-11T10:30:43.509Z",
       "byDay": {
         "2026-10-12": 1613,
@@ -2285,7 +2285,7 @@
       "baselineTna": 4,
       "baselineTs": "2026-11-18T07:20:30.285Z",
       "gained": 20,
-      "lastSeen": "2026-12-11T10:35:28.957Z",
+      "lastSeen": "2026-12-11T10:40:35.985Z",
       "lastRaid": "2026-12-08T14:00:59.719Z",
       "byDay": {
         "2026-11-18": 5,
@@ -4445,8 +4445,8 @@
     "f8e8e57f-4f64-4bfe-90b6-9f58308e8d45": {
       "username": "Faust_king",
       "rank": "recruit",
-      "online": true,
-      "server": "NA26",
+      "online": false,
+      "server": null,
       "tna": null,
       "baselineTna": null,
       "baselineTs": null,
