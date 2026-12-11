@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T18:20:34.745Z",
+  "updated": "2026-12-11T18:25:26.169Z",
   "guild": {
     "name": "YuChaYuan",
     "prefix": "YCY",
@@ -7,7 +7,7 @@
     "raidShort": "TNA",
     "color": "#2ca089"
   },
-  "online": 3,
+  "online": 2,
   "memberCount": 88,
   "members": {
     "0aef2f69-7099-4658-ba4a-c8227e3ee974": {
@@ -1059,7 +1059,7 @@
       "baselineTna": 4,
       "baselineTs": "2026-07-24T13:40:33.852Z",
       "gained": 120,
-      "lastSeen": "2026-12-11T18:20:34.745Z",
+      "lastSeen": "2026-12-11T18:25:26.169Z",
       "lastRaid": "2026-12-07T17:10:35.904Z",
       "byDay": {
         "2026-10-12": 75,
@@ -3704,7 +3704,7 @@
       "baselineTna": 26,
       "baselineTs": "2026-09-18T07:45:37.390Z",
       "gained": 3,
-      "lastSeen": "2026-12-11T18:20:34.745Z",
+      "lastSeen": "2026-12-11T18:25:26.169Z",
       "lastRaid": "2026-11-12T08:00:51.452Z",
       "byDay": {
         "2026-10-12": 28,
@@ -4188,8 +4188,8 @@
     "15474867-0119-4bf8-8df6-09f10c3a4d8e": {
       "username": "boyu_Xiaoyu",
       "rank": "recruit",
-      "online": true,
-      "server": "AS17",
+      "online": false,
+      "server": null,
       "tna": 79,
       "baselineTna": 74,
       "baselineTs": "2026-09-28T11:10:39.715Z",
