@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T08:20:36.400Z",
+  "updated": "2026-12-12T08:25:30.938Z",
   "guild": {
     "name": "YuChaYuan",
     "prefix": "YCY",
@@ -94,7 +94,7 @@
       "baselineTna": 1502,
       "baselineTs": "2026-06-06T18:47:42.183Z",
       "gained": 127,
-      "lastSeen": "2026-12-12T08:20:36.400Z",
+      "lastSeen": "2026-12-12T08:25:30.938Z",
       "lastRaid": "2026-12-11T11:05:35.890Z",
       "byDay": {
         "2026-10-13": 1613,
@@ -2280,12 +2280,12 @@
       "username": "MH8",
       "rank": "recruiter",
       "online": true,
-      "server": "AS3",
+      "server": "NA31",
       "tna": 24,
       "baselineTna": 4,
       "baselineTs": "2026-11-18T07:20:30.285Z",
       "gained": 20,
-      "lastSeen": "2026-12-12T08:20:36.400Z",
+      "lastSeen": "2026-12-12T08:25:30.938Z",
       "lastRaid": "2026-12-08T14:00:59.719Z",
       "byDay": {
         "2026-11-18": 5,
@@ -2637,7 +2637,7 @@
       "baselineTna": 3,
       "baselineTs": "2026-11-15T11:00:51.471Z",
       "gained": 25,
-      "lastSeen": "2026-12-12T08:20:36.400Z",
+      "lastSeen": "2026-12-12T08:25:30.938Z",
       "lastRaid": "2026-12-07T18:35:28.859Z",
       "byDay": {
         "2026-11-15": 3,
@@ -3701,12 +3701,12 @@
       "username": "StopRain",
       "rank": "recruit",
       "online": true,
-      "server": "AS13",
+      "server": "NA23",
       "tna": 29,
       "baselineTna": 26,
       "baselineTs": "2026-09-18T07:45:37.390Z",
       "gained": 3,
-      "lastSeen": "2026-12-12T08:20:36.400Z",
+      "lastSeen": "2026-12-12T08:25:30.938Z",
       "lastRaid": "2026-11-12T08:00:51.452Z",
       "byDay": {
         "2026-10-13": 28,
