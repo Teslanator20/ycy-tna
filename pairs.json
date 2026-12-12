@@ -2250,10 +2250,10 @@
     "bdf4d139-41bb-41f7-a20e-6411f840eab4|e4a23668-57d7-4f17-b58f-4a0fd17870ec": {
       "a": "bdf4d139-41bb-41f7-a20e-6411f840eab4",
       "b": "e4a23668-57d7-4f17-b58f-4a0fd17870ec",
-      "samples": 153,
+      "samples": 154,
       "usernameA": "StopRain",
       "usernameB": "woody123_is_god",
-      "lastTs": "2026-12-12T19:00:51.154Z"
+      "lastTs": "2026-12-12T19:05:26.788Z"
     },
     "a3c587d3-c4e3-43c1-9cf6-fd3850624161|bdf4d139-41bb-41f7-a20e-6411f840eab4": {
       "a": "a3c587d3-c4e3-43c1-9cf6-fd3850624161",
@@ -2466,10 +2466,10 @@
     "15474867-0119-4bf8-8df6-09f10c3a4d8e|e4a23668-57d7-4f17-b58f-4a0fd17870ec": {
       "a": "15474867-0119-4bf8-8df6-09f10c3a4d8e",
       "b": "e4a23668-57d7-4f17-b58f-4a0fd17870ec",
-      "samples": 81,
+      "samples": 82,
       "usernameA": "boyu_Xiaoyu",
       "usernameB": "woody123_is_god",
-      "lastTs": "2026-12-12T17:55:27.362Z"
+      "lastTs": "2026-12-12T19:05:26.788Z"
     },
     "15474867-0119-4bf8-8df6-09f10c3a4d8e|e2b6e8e4-0265-44c6-8892-a63733adc7fa": {
       "a": "15474867-0119-4bf8-8df6-09f10c3a4d8e",
@@ -2530,10 +2530,10 @@
     "15474867-0119-4bf8-8df6-09f10c3a4d8e|bdf4d139-41bb-41f7-a20e-6411f840eab4": {
       "a": "15474867-0119-4bf8-8df6-09f10c3a4d8e",
       "b": "bdf4d139-41bb-41f7-a20e-6411f840eab4",
-      "samples": 19,
+      "samples": 20,
       "usernameA": "boyu_Xiaoyu",
       "usernameB": "StopRain",
-      "lastTs": "2026-10-07T11:25:33.451Z"
+      "lastTs": "2026-12-12T19:05:26.788Z"
     },
     "0aef2f69-7099-4658-ba4a-c8227e3ee974|e4a23668-57d7-4f17-b58f-4a0fd17870ec": {
       "a": "0aef2f69-7099-4658-ba4a-c8227e3ee974",
@@ -4114,18 +4114,18 @@
     "9ae6255e-35dd-4c80-9808-3985ddcb8fcc|bdf4d139-41bb-41f7-a20e-6411f840eab4": {
       "a": "9ae6255e-35dd-4c80-9808-3985ddcb8fcc",
       "b": "bdf4d139-41bb-41f7-a20e-6411f840eab4",
-      "samples": 50,
+      "samples": 51,
       "usernameA": "Ivan1119",
       "usernameB": "StopRain",
-      "lastTs": "2026-12-12T19:00:51.154Z"
+      "lastTs": "2026-12-12T19:05:26.788Z"
     },
     "9ae6255e-35dd-4c80-9808-3985ddcb8fcc|e4a23668-57d7-4f17-b58f-4a0fd17870ec": {
       "a": "9ae6255e-35dd-4c80-9808-3985ddcb8fcc",
       "b": "e4a23668-57d7-4f17-b58f-4a0fd17870ec",
-      "samples": 170,
+      "samples": 171,
       "usernameA": "Ivan1119",
       "usernameB": "woody123_is_god",
-      "lastTs": "2026-12-12T19:00:51.154Z"
+      "lastTs": "2026-12-12T19:05:26.788Z"
     },
     "165f669c-74c9-44ca-b0ac-4afcdcc1a4d3|35a6a719-027c-4c77-b7be-1ecc7458b8bd": {
       "a": "165f669c-74c9-44ca-b0ac-4afcdcc1a4d3",
@@ -4846,7 +4846,15 @@
       "usernameA": "boyu_Xiaoyu",
       "usernameB": "Coffee96357412",
       "lastTs": "2026-12-12T18:55:26.509Z"
+    },
+    "15474867-0119-4bf8-8df6-09f10c3a4d8e|9ae6255e-35dd-4c80-9808-3985ddcb8fcc": {
+      "a": "15474867-0119-4bf8-8df6-09f10c3a4d8e",
+      "b": "9ae6255e-35dd-4c80-9808-3985ddcb8fcc",
+      "samples": 1,
+      "usernameA": "boyu_Xiaoyu",
+      "usernameB": "Ivan1119",
+      "lastTs": "2026-12-12T19:05:26.788Z"
     }
   },
-  "updated": "2026-12-12T19:00:51.154Z"
+  "updated": "2026-12-12T19:05:26.788Z"
 }
