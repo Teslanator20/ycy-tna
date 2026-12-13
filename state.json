@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T07:50:39.888Z",
+  "updated": "2026-12-13T07:55:26.845Z",
   "guild": {
     "name": "YuChaYuan",
     "prefix": "YCY",
@@ -94,7 +94,7 @@
       "baselineTna": 1502,
       "baselineTs": "2026-06-06T18:47:42.183Z",
       "gained": 127,
-      "lastSeen": "2026-12-13T07:50:39.888Z",
+      "lastSeen": "2026-12-13T07:55:26.845Z",
       "lastRaid": "2026-12-11T11:05:35.890Z",
       "byDay": {
         "2026-10-14": 1613,
@@ -1054,12 +1054,12 @@
       "username": "woody123_is_god",
       "rank": "captain",
       "online": true,
-      "server": "AS15",
+      "server": "AS16",
       "tna": 124,
       "baselineTna": 4,
       "baselineTs": "2026-07-24T13:40:33.852Z",
       "gained": 120,
-      "lastSeen": "2026-12-13T07:50:39.888Z",
+      "lastSeen": "2026-12-13T07:55:26.845Z",
       "lastRaid": "2026-12-07T17:10:35.904Z",
       "byDay": {
         "2026-10-14": 78,
@@ -2280,12 +2280,12 @@
       "username": "MH8",
       "rank": "recruiter",
       "online": true,
-      "server": "AS15",
+      "server": "AS16",
       "tna": 24,
       "baselineTna": 4,
       "baselineTs": "2026-11-18T07:20:30.285Z",
       "gained": 20,
-      "lastSeen": "2026-12-13T07:50:39.888Z",
+      "lastSeen": "2026-12-13T07:55:26.845Z",
       "lastRaid": "2026-12-08T14:00:59.719Z",
       "byDay": {
         "2026-11-18": 5,
@@ -2638,7 +2638,7 @@
       "baselineTna": 3,
       "baselineTs": "2026-11-15T11:00:51.471Z",
       "gained": 25,
-      "lastSeen": "2026-12-13T07:50:39.888Z",
+      "lastSeen": "2026-12-13T07:55:26.845Z",
       "lastRaid": "2026-12-07T18:35:28.859Z",
       "byDay": {
         "2026-11-15": 3,
@@ -4283,19 +4283,6 @@
       "lastRaid": null,
       "byDay": {}
     },
-    "584c85c3-5424-4e59-8be1-5f3e97ba9f96": {
-      "username": "Jennifer1008_",
-      "rank": "recruit",
-      "online": false,
-      "server": null,
-      "tna": null,
-      "baselineTna": null,
-      "baselineTs": null,
-      "gained": 0,
-      "lastSeen": "2026-11-05T14:50:35.992Z",
-      "lastRaid": null,
-      "byDay": {}
-    },
     "756265c0-f633-4f98-aa88-95bf3aafa074": {
       "username": "Ran0612",
       "rank": "recruit",
@@ -4352,6 +4339,19 @@
         "2026-12-12": 9,
         "2026-12-13": 9
       }
+    },
+    "584c85c3-5424-4e59-8be1-5f3e97ba9f96": {
+      "username": "Jennifer1008_",
+      "rank": "recruit",
+      "online": false,
+      "server": null,
+      "tna": null,
+      "baselineTna": null,
+      "baselineTs": null,
+      "gained": 0,
+      "lastSeen": "2026-11-05T14:50:35.992Z",
+      "lastRaid": null,
+      "byDay": {}
     },
     "b668fbc7-fd23-43c4-95fc-bf7f5d06c0da": {
       "username": "Even_is_Even",
@@ -4458,12 +4458,12 @@
       "username": "Faust_king",
       "rank": "recruit",
       "online": true,
-      "server": "NA36",
+      "server": "AS3",
       "tna": null,
       "baselineTna": null,
       "baselineTs": null,
       "gained": 0,
-      "lastSeen": "2026-12-13T07:50:39.888Z",
+      "lastSeen": "2026-12-13T07:55:26.845Z",
       "lastRaid": null,
       "byDay": {}
     },
@@ -4660,12 +4660,12 @@
       "username": "dubowww",
       "rank": "recruit",
       "online": true,
-      "server": "NA8",
+      "server": "NA24",
       "tna": 9,
       "baselineTna": 9,
       "baselineTs": "2026-06-06T18:47:42.183Z",
       "gained": 0,
-      "lastSeen": "2026-12-13T07:50:39.888Z",
+      "lastSeen": "2026-12-13T07:55:26.845Z",
       "lastRaid": null,
       "byDay": {
         "2026-10-14": 9,
