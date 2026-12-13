@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T17:35:29.600Z",
+  "updated": "2026-12-13T17:40:32.842Z",
   "guild": {
     "name": "YuChaYuan",
     "prefix": "YCY",
@@ -7,7 +7,7 @@
     "raidShort": "TNA",
     "color": "#2ca089"
   },
-  "online": 4,
+  "online": 5,
   "memberCount": 88,
   "members": {
     "0aef2f69-7099-4658-ba4a-c8227e3ee974": {
@@ -1059,7 +1059,7 @@
       "baselineTna": 4,
       "baselineTs": "2026-07-24T13:40:33.852Z",
       "gained": 120,
-      "lastSeen": "2026-12-13T17:35:29.600Z",
+      "lastSeen": "2026-12-13T17:40:32.842Z",
       "lastRaid": "2026-12-07T17:10:35.904Z",
       "byDay": {
         "2026-10-14": 78,
@@ -3783,7 +3783,7 @@
       "baselineTna": 10,
       "baselineTs": "2026-11-04T04:15:37.820Z",
       "gained": 0,
-      "lastSeen": "2026-12-13T17:35:29.600Z",
+      "lastSeen": "2026-12-13T17:40:32.842Z",
       "lastRaid": null,
       "byDay": {
         "2026-11-04": 10,
@@ -3945,13 +3945,13 @@
     "9ae6255e-35dd-4c80-9808-3985ddcb8fcc": {
       "username": "Ivan1119",
       "rank": "recruit",
-      "online": false,
-      "server": null,
+      "online": true,
+      "server": "NA7",
       "tna": 94,
       "baselineTna": 84,
       "baselineTs": "2026-10-30T13:45:37.782Z",
       "gained": 10,
-      "lastSeen": "2026-12-12T23:45:37.293Z",
+      "lastSeen": "2026-12-13T17:40:32.842Z",
       "lastRaid": "2026-12-03T15:15:35.712Z",
       "byDay": {
         "2026-10-30": 87,
@@ -4204,7 +4204,7 @@
       "baselineTna": 74,
       "baselineTs": "2026-09-28T11:10:39.715Z",
       "gained": 5,
-      "lastSeen": "2026-12-13T17:35:29.600Z",
+      "lastSeen": "2026-12-13T17:40:32.842Z",
       "lastRaid": "2026-10-08T10:50:32.253Z",
       "byDay": {
         "2026-10-14": 79,
@@ -4740,7 +4740,7 @@
       "baselineTna": 1,
       "baselineTs": "2026-11-03T15:55:30.803Z",
       "gained": 0,
-      "lastSeen": "2026-12-13T17:35:29.600Z",
+      "lastSeen": "2026-12-13T17:40:32.842Z",
       "lastRaid": null,
       "byDay": {
         "2026-11-03": 1,
