@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T00:30:46.861Z",
+  "updated": "2026-12-14T00:35:26.925Z",
   "guild": {
     "name": "YuChaYuan",
     "prefix": "YCY",
@@ -2280,12 +2280,12 @@
       "username": "MH8",
       "rank": "recruiter",
       "online": true,
-      "server": "NA23",
+      "server": "NA19",
       "tna": 25,
       "baselineTna": 4,
       "baselineTs": "2026-11-18T07:20:30.285Z",
       "gained": 21,
-      "lastSeen": "2026-12-14T00:30:46.861Z",
+      "lastSeen": "2026-12-14T00:35:26.925Z",
       "lastRaid": "2026-12-13T10:55:31.156Z",
       "byDay": {
         "2026-11-18": 5,
@@ -4666,12 +4666,12 @@
       "username": "dubowww",
       "rank": "recruit",
       "online": true,
-      "server": "AS1",
+      "server": "EU20",
       "tna": 9,
       "baselineTna": 9,
       "baselineTs": "2026-06-06T18:47:42.183Z",
       "gained": 0,
-      "lastSeen": "2026-12-14T00:30:46.861Z",
+      "lastSeen": "2026-12-14T00:35:26.925Z",
       "lastRaid": null,
       "byDay": {
         "2026-10-15": 9,
