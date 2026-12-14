@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T04:35:27.259Z",
+  "updated": "2026-12-14T04:40:35.121Z",
   "guild": {
     "name": "YuChaYuan",
     "prefix": "YCY",
@@ -89,12 +89,12 @@
       "username": "0110jimmy",
       "rank": "chief",
       "online": true,
-      "server": "AS9",
+      "server": "NA5",
       "tna": 1629,
       "baselineTna": 1502,
       "baselineTs": "2026-06-06T18:47:42.183Z",
       "gained": 127,
-      "lastSeen": "2026-12-14T04:35:27.259Z",
+      "lastSeen": "2026-12-14T04:40:35.121Z",
       "lastRaid": "2026-12-11T11:05:35.890Z",
       "byDay": {
         "2026-10-15": 1613,
