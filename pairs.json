@@ -188,6 +188,15 @@
       "usernameA": "0110jimmy",
       "usernameB": "woody123_is_god",
       "lastTs": "2026-10-17T12:35:27.152Z"
+    },
+    "365cbbc3-e56a-42f1-8f7c-4eb9914512bf|72d00858-9575-4561-8393-d668ce1c42c8": {
+      "a": "365cbbc3-e56a-42f1-8f7c-4eb9914512bf",
+      "b": "72d00858-9575-4561-8393-d668ce1c42c8",
+      "count": 1,
+      "confirmed": 1,
+      "usernameA": "UUUUUZii_",
+      "usernameB": "zhoushen1025",
+      "lastTs": "2026-12-15T14:40:34.126Z"
     }
   },
   "copresence": {
@@ -4674,10 +4683,10 @@
     "17fce807-2718-4cb8-b0b9-c6464725dcf5|4791eb57-3607-4647-8d4f-59aaa879c5a4": {
       "a": "17fce807-2718-4cb8-b0b9-c6464725dcf5",
       "b": "4791eb57-3607-4647-8d4f-59aaa879c5a4",
-      "samples": 201,
+      "samples": 202,
       "usernameA": "MH8",
       "usernameB": "0110jimmy",
-      "lastTs": "2026-12-15T14:35:26.391Z"
+      "lastTs": "2026-12-15T14:40:34.126Z"
     },
     "17fce807-2718-4cb8-b0b9-c6464725dcf5|2b4be507-abf6-4172-99d9-29e88ff231b0": {
       "a": "17fce807-2718-4cb8-b0b9-c6464725dcf5",
@@ -4944,5 +4953,5 @@
       "lastTs": "2026-12-15T13:55:27.318Z"
     }
   },
-  "updated": "2026-12-15T14:35:26.391Z"
+  "updated": "2026-12-15T14:40:34.126Z"
 }
