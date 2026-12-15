@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T11:15:35.949Z",
+  "updated": "2026-12-15T11:20:36.791Z",
   "guild": {
     "name": "YuChaYuan",
     "prefix": "YCY",
@@ -7,7 +7,7 @@
     "raidShort": "TNA",
     "color": "#2ca089"
   },
-  "online": 5,
+  "online": 4,
   "memberCount": 88,
   "members": {
     "01ca79a1-7805-4458-b52d-cfb7f809a808": {
@@ -94,7 +94,7 @@
       "baselineTna": 1502,
       "baselineTs": "2026-06-06T18:47:42.183Z",
       "gained": 127,
-      "lastSeen": "2026-12-15T11:15:35.949Z",
+      "lastSeen": "2026-12-15T11:20:36.791Z",
       "lastRaid": "2026-12-11T11:05:35.890Z",
       "byDay": {
         "2026-10-16": 1613,
@@ -1278,13 +1278,13 @@
     "5a8759de-669b-477c-ad86-9d80eb8ff504": {
       "username": "Nightstar_TW",
       "rank": "captain",
-      "online": false,
-      "server": null,
+      "online": true,
+      "server": "AS7",
       "tna": 42,
       "baselineTna": 42,
       "baselineTs": "2026-06-06T18:47:42.183Z",
       "gained": 0,
-      "lastSeen": "2026-12-15T09:20:33.705Z",
+      "lastSeen": "2026-12-15T11:20:36.791Z",
       "lastRaid": null,
       "byDay": {
         "2026-10-16": 42,
@@ -2285,7 +2285,7 @@
       "baselineTna": 4,
       "baselineTs": "2026-11-18T07:20:30.285Z",
       "gained": 21,
-      "lastSeen": "2026-12-15T11:15:35.949Z",
+      "lastSeen": "2026-12-15T11:20:36.791Z",
       "lastRaid": "2026-12-13T10:55:31.156Z",
       "byDay": {
         "2026-11-18": 5,
@@ -2634,14 +2634,14 @@
     "365cbbc3-e56a-42f1-8f7c-4eb9914512bf": {
       "username": "UUUUUZii_",
       "rank": "recruiter",
-      "online": true,
-      "server": "NA3",
-      "tna": 28,
+      "online": false,
+      "server": null,
+      "tna": 29,
       "baselineTna": 3,
       "baselineTs": "2026-11-15T11:00:51.471Z",
-      "gained": 25,
+      "gained": 26,
       "lastSeen": "2026-12-15T11:15:35.949Z",
-      "lastRaid": "2026-12-07T18:35:28.859Z",
+      "lastRaid": "2026-12-15T11:20:36.791Z",
       "byDay": {
         "2026-11-15": 3,
         "2026-11-16": 3,
@@ -2673,7 +2673,7 @@
         "2026-12-12": 28,
         "2026-12-13": 28,
         "2026-12-14": 28,
-        "2026-12-15": 28
+        "2026-12-15": 29
       }
     },
     "e2b6e8e4-0265-44c6-8892-a63733adc7fa": {
@@ -3706,8 +3706,8 @@
     "bdf4d139-41bb-41f7-a20e-6411f840eab4": {
       "username": "StopRain",
       "rank": "recruit",
-      "online": true,
-      "server": "AS3",
+      "online": false,
+      "server": null,
       "tna": 29,
       "baselineTna": 26,
       "baselineTs": "2026-09-18T07:45:37.390Z",
@@ -4677,7 +4677,7 @@
       "baselineTna": 9,
       "baselineTs": "2026-06-06T18:47:42.183Z",
       "gained": 0,
-      "lastSeen": "2026-12-15T11:15:35.949Z",
+      "lastSeen": "2026-12-15T11:20:36.791Z",
       "lastRaid": null,
       "byDay": {
         "2026-10-16": 9,
