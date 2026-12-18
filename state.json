@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T08:52:48.812Z",
+  "updated": "2026-12-18T08:55:43.611Z",
   "guild": {
     "name": "YuChaYuan",
     "prefix": "YCY",
@@ -7,7 +7,7 @@
     "raidShort": "TNA",
     "color": "#2ca089"
   },
-  "online": 1,
+  "online": 0,
   "memberCount": 88,
   "members": {
     "01ca79a1-7805-4458-b52d-cfb7f809a808": {
@@ -1278,8 +1278,8 @@
     "5a8759de-669b-477c-ad86-9d80eb8ff504": {
       "username": "Nightstar_TW",
       "rank": "captain",
-      "online": true,
-      "server": "AS1",
+      "online": false,
+      "server": null,
       "tna": 43,
       "baselineTna": 42,
       "baselineTs": "2026-06-06T18:47:42.183Z",
