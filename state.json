@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T18:30:55.047Z",
+  "updated": "2026-12-18T18:35:33.347Z",
   "guild": {
     "name": "YuChaYuan",
     "prefix": "YCY",
@@ -4765,12 +4765,12 @@
       "username": "o0Amy0o",
       "rank": "recruit",
       "online": true,
-      "server": "EU6",
+      "server": "AS6",
       "tna": 1,
       "baselineTna": 1,
       "baselineTs": "2026-11-03T15:55:30.803Z",
       "gained": 0,
-      "lastSeen": "2026-12-18T18:30:55.047Z",
+      "lastSeen": "2026-12-18T18:35:33.347Z",
       "lastRaid": null,
       "byDay": {
         "2026-11-03": 1,
