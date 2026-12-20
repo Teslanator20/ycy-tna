@@ -4947,10 +4947,10 @@
     "409bbbe1-1d9e-42ab-bfab-66884539869d|5a8759de-669b-477c-ad86-9d80eb8ff504": {
       "a": "409bbbe1-1d9e-42ab-bfab-66884539869d",
       "b": "5a8759de-669b-477c-ad86-9d80eb8ff504",
-      "samples": 2,
+      "samples": 3,
       "usernameA": "dubowww",
       "usernameB": "Nightstar_TW",
-      "lastTs": "2026-12-15T13:55:27.318Z"
+      "lastTs": "2026-12-20T07:40:52.754Z"
     },
     "165f669c-74c9-44ca-b0ac-4afcdcc1a4d3|5a8759de-669b-477c-ad86-9d80eb8ff504": {
       "a": "165f669c-74c9-44ca-b0ac-4afcdcc1a4d3",
@@ -5017,5 +5017,5 @@
       "lastTs": "2026-12-20T05:55:32.683Z"
     }
   },
-  "updated": "2026-12-20T07:35:31.607Z"
+  "updated": "2026-12-20T07:40:52.754Z"
 }
