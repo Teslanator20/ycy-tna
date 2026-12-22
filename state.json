@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T10:25:34.401Z",
+  "updated": "2026-12-22T10:30:56.604Z",
   "guild": {
     "name": "YuChaYuan",
     "prefix": "YCY",
@@ -7,7 +7,7 @@
     "raidShort": "TNA",
     "color": "#2ca089"
   },
-  "online": 2,
+  "online": 1,
   "memberCount": 88,
   "members": {
     "01ca79a1-7805-4458-b52d-cfb7f809a808": {
@@ -2862,7 +2862,7 @@
       "baselineTna": 38,
       "baselineTs": "2026-06-06T18:47:42.183Z",
       "gained": 0,
-      "lastSeen": "2026-12-22T10:25:34.401Z",
+      "lastSeen": "2026-12-22T10:30:56.604Z",
       "lastRaid": null,
       "byDay": {
         "2026-10-23": 38,
@@ -4787,8 +4787,8 @@
     "165f669c-74c9-44ca-b0ac-4afcdcc1a4d3": {
       "username": "o0Amy0o",
       "rank": "recruit",
-      "online": true,
-      "server": "EU18",
+      "online": false,
+      "server": null,
       "tna": 1,
       "baselineTna": 1,
       "baselineTs": "2026-11-03T15:55:30.803Z",
