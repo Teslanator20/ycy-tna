@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T06:35:35.546Z",
+  "updated": "2026-12-23T06:40:40.358Z",
   "guild": {
     "name": "YuChaYuan",
     "prefix": "YCY",
@@ -2859,12 +2859,12 @@
       "username": "OCcar321",
       "rank": "recruiter",
       "online": true,
-      "server": "AS10",
+      "server": "AS6",
       "tna": 38,
       "baselineTna": 38,
       "baselineTs": "2026-06-06T18:47:42.183Z",
       "gained": 0,
-      "lastSeen": "2026-12-23T06:35:35.546Z",
+      "lastSeen": "2026-12-23T06:40:40.358Z",
       "lastRaid": null,
       "byDay": {
         "2026-10-24": 38,
