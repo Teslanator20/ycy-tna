@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T22:15:40.071Z",
+  "updated": "2026-12-23T22:20:39.535Z",
   "guild": {
     "name": "YuChaYuan",
     "prefix": "YCY",
@@ -7,7 +7,7 @@
     "raidShort": "TNA",
     "color": "#2ca089"
   },
-  "online": 1,
+  "online": 0,
   "memberCount": 88,
   "members": {
     "01ca79a1-7805-4458-b52d-cfb7f809a808": {
@@ -3975,8 +3975,8 @@
     "9ae6255e-35dd-4c80-9808-3985ddcb8fcc": {
       "username": "Ivan1119",
       "rank": "recruit",
-      "online": true,
-      "server": "AS2",
+      "online": false,
+      "server": null,
       "tna": 96,
       "baselineTna": 84,
       "baselineTs": "2026-10-30T13:45:37.782Z",
