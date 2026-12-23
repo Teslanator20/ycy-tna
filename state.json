@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T04:55:31.791Z",
+  "updated": "2026-12-23T05:01:03.533Z",
   "guild": {
     "name": "YuChaYuan",
     "prefix": "YCY",
@@ -3798,12 +3798,12 @@
       "username": "CC_KayOWO",
       "rank": "recruit",
       "online": true,
-      "server": "NA7",
+      "server": "AS10",
       "tna": 10,
       "baselineTna": 10,
       "baselineTs": "2026-11-04T04:15:37.820Z",
       "gained": 0,
-      "lastSeen": "2026-12-23T04:55:31.791Z",
+      "lastSeen": "2026-12-23T05:01:03.533Z",
       "lastRaid": null,
       "byDay": {
         "2026-11-04": 10,
