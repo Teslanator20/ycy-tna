@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T06:15:43.561Z",
+  "updated": "2026-12-26T06:20:40.570Z",
   "guild": {
     "name": "YuChaYuan",
     "prefix": "YCY",
@@ -2210,7 +2210,7 @@
       "baselineTna": 4,
       "baselineTs": "2026-11-18T07:20:30.285Z",
       "gained": 34,
-      "lastSeen": "2026-12-26T06:15:43.561Z",
+      "lastSeen": "2026-12-26T06:20:40.570Z",
       "lastRaid": "2026-12-25T15:05:33.604Z",
       "byDay": {
         "2026-11-18": 5,
@@ -3734,7 +3734,7 @@
       "baselineTna": 26,
       "baselineTs": "2026-09-18T07:45:37.390Z",
       "gained": 3,
-      "lastSeen": "2026-12-26T06:15:43.561Z",
+      "lastSeen": "2026-12-26T06:20:40.570Z",
       "lastRaid": "2026-11-12T08:00:51.452Z",
       "byDay": {
         "2026-10-27": 28,
@@ -3809,7 +3809,7 @@
       "baselineTna": 10,
       "baselineTs": "2026-11-04T04:15:37.820Z",
       "gained": 0,
-      "lastSeen": "2026-12-26T06:15:43.561Z",
+      "lastSeen": "2026-12-26T06:20:40.570Z",
       "lastRaid": null,
       "byDay": {
         "2026-11-04": 10,
