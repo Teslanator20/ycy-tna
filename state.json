@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T09:01:12.951Z",
+  "updated": "2026-12-26T09:05:31.746Z",
   "guild": {
     "name": "YuChaYuan",
     "prefix": "YCY",
@@ -7,7 +7,7 @@
     "raidShort": "TNA",
     "color": "#2ca089"
   },
-  "online": 2,
+  "online": 4,
   "memberCount": 88,
   "members": {
     "01ca79a1-7805-4458-b52d-cfb7f809a808": {
@@ -88,13 +88,13 @@
     "4791eb57-3607-4647-8d4f-59aaa879c5a4": {
       "username": "0110jimmy",
       "rank": "chief",
-      "online": false,
-      "server": null,
+      "online": true,
+      "server": "AS4",
       "tna": 1642,
       "baselineTna": 1502,
       "baselineTs": "2026-06-06T18:47:42.183Z",
       "gained": 140,
-      "lastSeen": "2026-12-26T07:55:33.009Z",
+      "lastSeen": "2026-12-26T09:05:31.746Z",
       "lastRaid": "2026-12-25T05:05:33.810Z",
       "byDay": {
         "2026-10-27": 1616,
@@ -2205,12 +2205,12 @@
       "username": "MH8",
       "rank": "recruiter",
       "online": true,
-      "server": "AS10",
+      "server": "AS3",
       "tna": 38,
       "baselineTna": 4,
       "baselineTs": "2026-11-18T07:20:30.285Z",
       "gained": 34,
-      "lastSeen": "2026-12-26T09:01:12.951Z",
+      "lastSeen": "2026-12-26T09:05:31.746Z",
       "lastRaid": "2026-12-25T15:05:33.604Z",
       "byDay": {
         "2026-11-18": 5,
@@ -3258,7 +3258,7 @@
       "baselineTna": 4,
       "baselineTs": "2026-07-02T10:50:32.800Z",
       "gained": 4,
-      "lastSeen": "2026-12-26T09:01:12.951Z",
+      "lastSeen": "2026-12-26T09:05:31.746Z",
       "lastRaid": "2026-07-05T17:50:27.502Z",
       "byDay": {
         "2026-10-27": 8,
@@ -4807,13 +4807,13 @@
     "165f669c-74c9-44ca-b0ac-4afcdcc1a4d3": {
       "username": "o0Amy0o",
       "rank": "recruit",
-      "online": false,
-      "server": null,
+      "online": true,
+      "server": "AS8",
       "tna": 1,
       "baselineTna": 1,
       "baselineTs": "2026-11-03T15:55:30.803Z",
       "gained": 0,
-      "lastSeen": "2026-12-23T11:55:32.679Z",
+      "lastSeen": "2026-12-26T09:05:31.746Z",
       "lastRaid": null,
       "byDay": {
         "2026-11-03": 1,
