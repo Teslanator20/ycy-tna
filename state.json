@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T11:30:50.695Z",
+  "updated": "2026-12-28T11:35:35.511Z",
   "guild": {
     "name": "YuChaYuan",
     "prefix": "YCY",
@@ -7,7 +7,7 @@
     "raidShort": "TNA",
     "color": "#2ca089"
   },
-  "online": 3,
+  "online": 2,
   "memberCount": 87,
   "members": {
     "01ca79a1-7805-4458-b52d-cfb7f809a808": {
@@ -94,7 +94,7 @@
       "baselineTna": 1502,
       "baselineTs": "2026-06-06T18:47:42.183Z",
       "gained": 140,
-      "lastSeen": "2026-12-28T11:30:50.695Z",
+      "lastSeen": "2026-12-28T11:35:35.511Z",
       "lastRaid": "2026-12-25T05:05:33.810Z",
       "byDay": {
         "2026-10-29": 1616,
@@ -2135,7 +2135,7 @@
       "baselineTna": 4,
       "baselineTs": "2026-11-18T07:20:30.285Z",
       "gained": 36,
-      "lastSeen": "2026-12-28T11:30:50.695Z",
+      "lastSeen": "2026-12-28T11:35:35.511Z",
       "lastRaid": "2026-12-27T07:20:38.722Z",
       "byDay": {
         "2026-11-18": 5,
@@ -3657,8 +3657,8 @@
     "bdf4d139-41bb-41f7-a20e-6411f840eab4": {
       "username": "StopRain",
       "rank": "recruit",
-      "online": true,
-      "server": "AS7",
+      "online": false,
+      "server": null,
       "tna": 29,
       "baselineTna": 26,
       "baselineTs": "2026-09-18T07:45:37.390Z",
