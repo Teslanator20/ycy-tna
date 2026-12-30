@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T16:01:20.220Z",
+  "updated": "2026-12-30T16:05:36.709Z",
   "guild": {
     "name": "YuChaYuan",
     "prefix": "YCY",
@@ -1354,12 +1354,12 @@
       "username": "Coffee96357412",
       "rank": "captain",
       "online": true,
-      "server": "AS8",
+      "server": "AS16",
       "tna": 2,
       "baselineTna": 2,
       "baselineTs": "2026-06-13T10:50:26.428Z",
       "gained": 0,
-      "lastSeen": "2026-12-30T16:01:20.220Z",
+      "lastSeen": "2026-12-30T16:05:36.709Z",
       "lastRaid": null,
       "byDay": {
         "2026-10-31": 2,
