@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T14:15:37.227Z",
+  "updated": "2027-01-01T14:20:41.150Z",
   "guild": {
     "name": "YuChaYuan",
     "prefix": "YCY",
@@ -2130,12 +2130,12 @@
       "username": "MH8",
       "rank": "recruiter",
       "online": true,
-      "server": "EU6",
+      "server": "EU5",
       "tna": 44,
       "baselineTna": 4,
       "baselineTs": "2026-11-18T07:20:30.285Z",
       "gained": 40,
-      "lastSeen": "2027-01-01T14:15:37.227Z",
+      "lastSeen": "2027-01-01T14:20:41.150Z",
       "lastRaid": "2027-01-01T11:05:30.485Z",
       "byDay": {
         "2026-11-18": 5,
