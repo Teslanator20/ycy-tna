@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T17:05:30.991Z",
+  "updated": "2027-01-02T17:10:38.957Z",
   "guild": {
     "name": "YuChaYuan",
     "prefix": "YCY",
@@ -3835,7 +3835,7 @@
       "baselineTna": null,
       "baselineTs": null,
       "gained": 0,
-      "lastSeen": "2027-01-02T17:05:30.991Z",
+      "lastSeen": "2027-01-02T17:10:38.957Z",
       "lastRaid": null,
       "byDay": {}
     },
